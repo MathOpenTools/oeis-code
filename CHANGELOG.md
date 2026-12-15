@@ -19,6 +19,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Changed
 
+- The GitHub organization is now MathOpenTools (was oeistools): links, install
+  commands and the documentation site (`mathopentools.github.io`) use the new
+  name. Old GitHub links redirect; old documentation links do not.
 - The `pari` extra installs cypari2 2.2.3 or later on Python 3.12 and
   later (it was held below 2.2, which has no wheels for 3.13 and 3.14);
   Python 3.10 and 3.11 keep cypari2 2.1.
@@ -71,5 +74,5 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - MkDocs Material documentation deployed to GitHub Pages.
 - SPDX license headers across all source files.
 
-[Unreleased]: https://github.com/oeistools/oeis-code/compare/v0.1.0...HEAD
-[0.1.0]: https://github.com/oeistools/oeis-code/releases/tag/v0.1.0
+[Unreleased]: https://github.com/MathOpenTools/oeis-code/compare/v0.1.0...HEAD
+[0.1.0]: https://github.com/MathOpenTools/oeis-code/releases/tag/v0.1.0

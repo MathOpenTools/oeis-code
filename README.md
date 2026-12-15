@@ -1,10 +1,10 @@
 # oeis-code
 
 [![PyPI](https://img.shields.io/pypi/v/oeis-code?label=PyPI)](https://pypi.org/project/oeis-code/)
-[![CI](https://github.com/oeistools/oeis-code/actions/workflows/tests.yml/badge.svg?branch=main)](https://github.com/oeistools/oeis-code/actions/workflows/tests.yml?query=branch%3Amain)
+[![CI](https://github.com/MathOpenTools/oeis-code/actions/workflows/tests.yml/badge.svg?branch=main)](https://github.com/MathOpenTools/oeis-code/actions/workflows/tests.yml?query=branch%3Amain)
 [![Python](https://img.shields.io/pypi/pyversions/oeis-code)](https://pypi.org/project/oeis-code/)
-[![License: MIT](https://img.shields.io/badge/license-MIT-blue)](https://github.com/oeistools/oeis-code/blob/main/LICENSE)
-[![Documentation](https://img.shields.io/badge/docs-MkDocs-blue)](https://oeistools.github.io/oeis-code/)
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue)](https://github.com/MathOpenTools/oeis-code/blob/main/LICENSE)
+[![Documentation](https://img.shields.io/badge/docs-MkDocs-blue)](https://mathopentools.github.io/oeis-code/)
 
 Mini OEIS in Python with PARI/GP support.
 

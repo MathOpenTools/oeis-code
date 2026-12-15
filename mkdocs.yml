@@ -3,7 +3,7 @@
 
 site_name: oeis-code
 site_description: Mini OEIS in Python with PARI/GP support.
-site_url: https://oeistools.github.io/oeis-code/
+site_url: https://mathopentools.github.io/oeis-code/
 
 theme:
   name: material
@@ -40,8 +40,8 @@ theme:
   # no Google Fonts: the system fonts
   font: false
 
-repo_name: oeistools/oeis-code
-repo_url: https://github.com/oeistools/oeis-code
+repo_name: MathOpenTools/oeis-code
+repo_url: https://github.com/MathOpenTools/oeis-code
 
 nav:
   - Home: index.md

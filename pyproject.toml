@@ -60,10 +60,10 @@ docs = [
 ]
 
 [project.urls]
-Homepage = "https://github.com/oeistools/oeis-code"
-Documentation = "https://oeistools.github.io/oeis-code/"
-"Bug Tracker" = "https://github.com/oeistools/oeis-code/issues"
-Changelog = "https://github.com/oeistools/oeis-code/blob/main/CHANGELOG.md"
+Homepage = "https://github.com/MathOpenTools/oeis-code"
+Documentation = "https://mathopentools.github.io/oeis-code/"
+"Bug Tracker" = "https://github.com/MathOpenTools/oeis-code/issues"
+Changelog = "https://github.com/MathOpenTools/oeis-code/blob/main/CHANGELOG.md"
 
 [tool.setuptools]
 package-dir = { "" = "src" }
