@@ -24,7 +24,7 @@ If applicable, add screenshots or output logs to help explain your problem.
 
 **Environment (please complete the following information):**
  - OS: [e.g. Ubuntu 22.04, Windows 11, macOS]
- - Python version: [e.g. 3.11]
+ - Python version: [e.g. 3.13]
  - oeis-tools version: [e.g. 0.1.0]
 
 **Additional context**

@@ -16,16 +16,13 @@ authors = [
 ]
 description = "Mini OEIS in Python with PARI/GP support"
 readme = "README.md"
-requires-python = ">=3.10"
+requires-python = ">=3.13"
 license = { text = "MIT" }
 
 classifiers = [
     "Development Status :: 3 - Alpha",
     "Programming Language :: Python :: 3",
     "Programming Language :: Python :: 3 :: Only",
-    "Programming Language :: Python :: 3.10",
-    "Programming Language :: Python :: 3.11",
-    "Programming Language :: Python :: 3.12",
     "Programming Language :: Python :: 3.13",
     "Programming Language :: Python :: 3.14",
     "License :: OSI Approved :: MIT License",
@@ -36,11 +33,8 @@ classifiers = [
 dependencies = []
 
 [project.optional-dependencies]
-# cypari2 2.2.x has wheels for Python 3.12 and later; before 3.12 the
-# older 2.1 line is kept (it builds with Cython < 3, see the CI).
 pari = [
-    "cypari2>=2.1.4,<2.2; python_version < '3.12'",
-    "cypari2>=2.2.3; python_version >= '3.12'",
+    "cypari2>=2.2.3",
 ]
 test = [
     "pytest>=7",
