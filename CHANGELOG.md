@@ -19,12 +19,11 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Changed
 
-- The GitHub organization is now MathOpenTools (was oeistools): links, install
+- The GitHub organization is now MathOpenTools: links, install
   commands and the documentation site (`mathopentools.github.io`) use the new
   name. Old GitHub links redirect; old documentation links do not.
-- The `pari` extra installs cypari2 2.2.3 or later on Python 3.12 and
-  later (it was held below 2.2, which has no wheels for 3.13 and 3.14);
-  Python 3.10 and 3.11 keep cypari2 2.1.
+- The `pari` extra installs cypari2 2.2.3 or later (it was held below
+  2.2, which has no wheels for Python 3.13 and 3.14).
 - `get(..., backend="auto")` uses PARI/GP when cypari2 can be imported
   and Python otherwise; it no longer hides a PARI error by retrying in
   Python.
@@ -51,9 +50,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Removed
 
-- **INCOMPATIBLE:** Python 3.9 is no longer supported; oeis-code needs
-  Python 3.10 or later. 3.9 reached its end of life in October 2025, and
-  CI can no longer install it. CI now tests Python 3.10 to 3.14.
+- **INCOMPATIBLE:** Python 3.9 to 3.12 are no longer supported; oeis-code
+  needs Python 3.13 or later, like ER2. CI tests Python 3.13 and 3.14.
 
 ## [0.1.0] - 2026-04-28
 
@@ -75,4 +73,4 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - SPDX license headers across all source files.
 
 [Unreleased]: https://github.com/MathOpenTools/oeis-code/compare/v0.1.0...HEAD
-[0.1.0]: https://github.com/MathOpenTools/oeis-code/releases/tag/v0.1.0
+[0.1.0]: https://pypi.org/project/oeis-code/0.1.0/
