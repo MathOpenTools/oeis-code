@@ -19,6 +19,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Changed
 
+- `Makefile` updated from the project template: `make version` prints the
+  version of the package.
 - The GitHub organization is now MathOpenTools: links, install
   commands and the documentation site (`mathopentools.github.io`) use the new
   name. Old GitHub links redirect; old documentation links do not.

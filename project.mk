@@ -11,6 +11,8 @@ DOCS_CMD    := uv run --extra docs mkdocs build --strict
 # The version lives in src/oeis_code/__init__.py (setuptools dynamic).
 VERSION_CMD := sed -i -E 's/^__version__ = ".*"/__version__ = "$(VERSION)"/' \
                src/oeis_code/__init__.py
+SHOW_VERSION_CMD := sed -n 's/^__version__ = "\(.*\)"/\1/p' \
+                    src/oeis_code/__init__.py
 # REUSE 3.3: every file with its licence and copyright (CON-COD-001-R031)
 LINT_CMD    := uv run ruff format --check . && uv run ruff check . && \
                uvx reuse lint -q
